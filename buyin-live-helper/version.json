@@ -1,0 +1,7 @@
+{
+  "version": "0.1.41",
+  "notes": "固定扩展 ID + 自托管自动更新上线（v0.1.41）",
+  "downloadUrl": "https://github.com/aso031/buyin-live-helper/releases/download/v0.1.41/buyin-live-helper.crx",
+  "updateUrl": "https://raw.githubusercontent.com/aso031/buyin-live-helper/main/buyin-live-helper/update.xml",
+  "publishedAt": "2026-12-10T07:25:26.404Z"
+}
