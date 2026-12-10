@@ -1,7 +1,8 @@
 {
-  "version": "0.1.41",
-  "notes": "固定扩展 ID + 自托管自动更新上线（v0.1.41）",
-  "downloadUrl": "https://github.com/aso031/buyin-live-helper/releases/download/v0.1.41/buyin-live-helper.crx",
+  "version": "0.1.42",
+  "notes": "方案 B：目录覆盖更新脚本 + 面板「重新加载扩展」",
+  "downloadUrl": "https://github.com/aso031/buyin-live-helper/releases/download/v0.1.42/buyin-live-helper.crx",
+  "zipUrl": "https://github.com/aso031/buyin-live-helper/releases/download/v0.1.42/buyin-live-helper-v0.1.42.zip",
   "updateUrl": "https://raw.githubusercontent.com/aso031/buyin-live-helper/main/buyin-live-helper/update.xml",
-  "publishedAt": "2026-12-10T07:25:26.404Z"
+  "publishedAt": "2026-12-10T13:52:06.616Z"
 }
